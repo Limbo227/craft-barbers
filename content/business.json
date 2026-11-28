@@ -1,0 +1,51 @@
+{
+  "_help": {
+    "general": "Anything left empty (\"\") is simply not shown on the site. Nothing is ever made up to fill a gap.",
+    "hours": "UK time, 24h: \"09:00-19:00\". Split day: \"09:00-13:00, 14:00-18:00\". Day off: \"Closed\". Unknown: \"\".",
+    "phone": "Write it as customers dial it, e.g. \"020 1234 5678\". The site makes it a +44 tap-to-call link.",
+    "address.mapUrl": "Optional: the Share link from Google Maps. If empty, the site builds a Maps link from the address.",
+    "services": "A service only appears on the site once it has a price, e.g. \"£20\". Duration is optional, e.g. \"30 min\".",
+    "team": "Only people with a name are shown. Photo: a path under assets/images/web/team/ (run tools/optimize-images.ps1 first).",
+    "photos": "Paths to optimised photos in assets/images/web/. Remove a line to drop a photo from the site."
+  },
+
+  "name": "Craft Barbers",
+  "tagline": "",
+  "about": "",
+
+  "address": { "street": "", "city": "", "postcode": "", "mapUrl": "" },
+  "phone": "",
+  "email": "",
+  "instagram": "",
+  "bookingUrl": "",
+
+  "hours": {
+    "mon": "", "tue": "", "wed": "", "thu": "", "fri": "", "sat": "", "sun": ""
+  },
+
+  "services": [
+    { "name": "Haircut", "price": "", "duration": "" },
+    { "name": "Skin Fade", "price": "", "duration": "" },
+    { "name": "Beard Trim", "price": "", "duration": "" },
+    { "name": "Cut & Beard", "price": "", "duration": "" }
+  ],
+
+  "team": [
+    { "name": "", "role": "", "photo": "" }
+  ],
+
+  "photos": {
+    "shop": [
+      { "src": "assets/images/web/interior/interior1.jpg", "alt": "Row of barber chairs with Craft Barber capes and lit mirrors" },
+      { "src": "assets/images/web/interior/interior3.jpg", "alt": "The shop floor: barber chairs, lit mirrors and the waiting bench" }
+    ],
+    "gallery": [
+      { "src": "assets/images/web/cuts/cut6jpg.jpg", "alt": "Textured cut with a low taper, seen from behind" },
+      { "src": "assets/images/web/cuts/cut2.jpg", "alt": "Curly top with a taper fade, side profile" },
+      { "src": "assets/images/web/cuts/cut5.jpg", "alt": "Side part with a taper fade" },
+      { "src": "assets/images/web/cuts/cut3.jpg", "alt": "Short textured cut, back view" },
+      { "src": "assets/images/web/cuts/cut4.jpg", "alt": "Swept-back cut with a low fade" }
+    ],
+    "exterior": { "src": "assets/images/web/exterior/exterior1.jpg", "alt": "The Craft Barber shopfront from the street" }
+  }
+}
